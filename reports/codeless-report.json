@@ -1,0 +1,38 @@
+{
+  "project": "SteamFinder-UI-E2E",
+  "tool": "TestCraft-Codeless-Export",
+  "totalSteps": 4,
+  "healedSelectors": 1,
+  "executionMs": 48.27,
+  "status": "PASSED",
+  "trace": [
+    {
+      "step": 1,
+      "action": "open",
+      "locatorUsed": "/public/index.html",
+      "selfHealed": false,
+      "status": "PASSED"
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "locatorUsed": "[data-testid=\"appid-input\"]",
+      "selfHealed": false,
+      "status": "PASSED"
+    },
+    {
+      "step": 3,
+      "action": "click",
+      "locatorUsed": "#btn-search",
+      "selfHealed": true,
+      "status": "PASSED"
+    },
+    {
+      "step": 4,
+      "action": "assertText",
+      "locatorUsed": "#result-box",
+      "selfHealed": false,
+      "status": "PASSED"
+    }
+  ]
+}

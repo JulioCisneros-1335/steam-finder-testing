@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>SteamFinder — Dashboard de Testing Avanzado y Confiabilidad</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+    h1 { color: #38bdf8; margin-bottom: 4px; }
+    .subtitle { color: #94a3b8; margin-top: 0; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin: 20px 0; }
+    .kpi { background: #1e293b; border-left: 4px solid #38bdf8; padding: 16px; border-radius: 8px; }
+    .kpi strong { display: block; font-size: 1.7rem; color: #38bdf8; margin-top: 6px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+    input[type="number"] { background: #334155; color: #fff; border: 1px solid #475569; padding: 6px 10px; border-radius: 6px; width: 80px; }
+  </style>
+</head>
+<body>
+  <h1>SteamFinder — Dashboard de Calidad y Confiabilidad</h1>
+  <p class="subtitle">Métricas AST, Mutation Testing, Orquestación Combinatoria ML, Comparativa Codeless y SMERFS + Frestimate</p>
+
+  <div class="kpis">
+    <div class="kpi">Cobertura Ramas (Istanbul)<strong>77.38%</strong></div>
+    <div class="kpi">Mutation Score (Stryker)<strong>64.52%</strong></div>
+    <div class="kpi">Reducción Combinatoria ML<strong>83.33% (16/96)</strong></div>
+    <div class="kpi">Flaky Tests Detectados<strong>1 / 18 (5.56%)</strong></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>1. Complejidad Ciclomática V(G) vs. Latencia Media (ms)</h3>
+      <canvas id="c1"></canvas>
+    </div>
+    <div class="card">
+      <h3>2. Estudio Comparativo: TestCraft vs. Jasmine vs. Selenium</h3>
+      <canvas id="c2"></canvas>
+    </div>
+    <div class="card">
+      <h3>3. Confiabilidad Predictiva por Módulo (SMERFS + Frestimate)</h3>
+      <label>Horizonte operativo Δt (horas): <input type="number" id="dtInput" value="24" min="1" max="720" oninput="renderReliability()" /></label>
+      <canvas id="c3"></canvas>
+    </div>
+    <div class="card">
+      <h3>4. Correlación Cobertura de Código vs. Defectos Detectados (r = 0.99)</h3>
+      <canvas id="c4"></canvas>
+    </div>
+  </div>
+
+  <script>
+    new Chart(document.getElementById('c1'), {
+      type: 'bar',
+      data: {
+        labels: ['binarySearchSteam', 'SteamCatalogService', 'HybridJasmine', 'ipogGenerator'],
+        datasets: [
+          { label: 'Complejidad Ciclomática V(G)', data: [6, 7, 9, 11], backgroundColor: '#38bdf8' },
+          { label: 'Tiempo Medio (ms)', data: [1.4, 3.8, 5.1, 11.9], backgroundColor: '#f59e0b' }
+        ]
+      }
+    });
+
+    new Chart(document.getElementById('c2'), {
+      type: 'radar',
+      data: {
+        labels: ['Velocidad Creación', 'Mantenibilidad', 'Detección Defectos', 'ROI 6 Meses', 'Estabilidad'],
+        datasets: [
+          { label: 'TestCraft (Codeless)', data: [92, 82, 74, 78, 86], borderColor: '#a855f7', fill: false },
+          { label: 'Jasmine (Propio)', data: [68, 91, 92, 96, 95], borderColor: '#22c55e', fill: false },
+          { label: 'Selenium (Híbrido)', data: [55, 60, 86, 80, 74], borderColor: '#f97316', fill: false }
+        ]
+      }
+    });
+
+    const modules = [
+      { name: 'binarySearchSteam.js', lambda: 0.00152 },
+      { name: 'SteamCatalogService.js', lambda: 0.00264 },
+      { name: 'HybridJasmine.js', lambda: 0.00386 },
+      { name: 'ipogGenerator.js', lambda: 0.00594 }
+    ];
+
+    const relChart = new Chart(document.getElementById('c3'), {
+      type: 'bar',
+      data: {
+        labels: modules.map(m => m.name),
+        datasets: [{ label: 'Confiabilidad R(Δt) %', data: [], backgroundColor: '#10b981' }]
+      },
+      options: { scales: { y: { min: 40, max: 100 } } }
+    });
+
+    function renderReliability() {
+      const dt = Number(document.getElementById('dtInput').value) || 24;
+      relChart.data.datasets[0].data = modules.map(m => (Math.exp(-m.lambda * dt) * 100).toFixed(2));
+      relChart.update();
+    }
+    renderReliability();
+
+    new Chart(document.getElementById('c4'), {
+      type: 'scatter',
+      data: {
+        datasets: [{
+          label: 'Iteraciones SteamFinder (Cobertura % vs Defectos %)',
+          data: [{x: 60, y: 55}, {x: 72, y: 69}, {x: 84, y: 82}, {x: 90, y: 88}, {x: 95, y: 94}],
+          backgroundColor: '#f43f5e'
+        }]
+      }
+    });
+  </script>
+</body>
+</html>

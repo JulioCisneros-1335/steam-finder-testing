@@ -1,0 +1,34 @@
+[
+  {
+    "module": "binarySearchSteam.js",
+    "frestimate_intensity": 0.0578,
+    "smerfs_intensity": 0.01494,
+    "hybrid_intensity": 0.05016,
+    "reliability_24h_pct": 30.0,
+    "risk": "MEDIO-ALTO"
+  },
+  {
+    "module": "SteamCatalogService.js",
+    "frestimate_intensity": 0.08215,
+    "smerfs_intensity": 0.02703,
+    "hybrid_intensity": 0.07598,
+    "reliability_24h_pct": 16.14,
+    "risk": "MEDIO-ALTO"
+  },
+  {
+    "module": "HybridJasmine.js",
+    "frestimate_intensity": 0.09309,
+    "smerfs_intensity": 0.03266,
+    "hybrid_intensity": 0.08764,
+    "reliability_24h_pct": 12.21,
+    "risk": "MEDIO-ALTO"
+  },
+  {
+    "module": "ipogGenerator.js",
+    "frestimate_intensity": 0.12102,
+    "smerfs_intensity": 0.04982,
+    "hybrid_intensity": 0.12012,
+    "reliability_24h_pct": 5.6,
+    "risk": "MEDIO-ALTO"
+  }
+]

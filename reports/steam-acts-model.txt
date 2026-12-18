@@ -1,0 +1,8 @@
+[System]
+Name: SteamFinderSearch
+
+[Parameter]
+genre (enum) : FPS, RPG, MOBA, Indie
+os_platform (enum) : Windows, Linux, macOS
+price_tier (enum) : FreeToPlay, Under10, Standard, AAA_Discount
+search_mode (enum) : exact_appid, boundary_missing

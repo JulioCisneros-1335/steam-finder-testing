@@ -1,0 +1,27 @@
+{
+  "scenarios": 15,
+  "anova_dev_time": {
+    "F": 188.58,
+    "p_value": 0.0
+  },
+  "ttest_defects_jasmine_vs_testcraft": {
+    "t": 10.8333,
+    "p_value": 0.0
+  },
+  "levene_maintainability_variance": {
+    "W": 6.332,
+    "p_value": 0.003949,
+    "var_TestCraft": 0.1474,
+    "var_Jasmine": 0.0084,
+    "var_Selenium": 0.3065
+  },
+  "roi_6_months_pct": {
+    "TestCraft": 489.62,
+    "Jasmine": 3270.81,
+    "Selenium": 1266.5
+  },
+  "pearson_defects_vs_roi": {
+    "r": 0.8957,
+    "p_value": 0.2933
+  }
+}

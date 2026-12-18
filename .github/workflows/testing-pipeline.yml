@@ -1,0 +1,64 @@
+name: SteamFinder - Pipeline Integral de Testing Avanzado
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  steam-quality-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Checkout del repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 2. Configurar Node.js y Python
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 3. Instalar dependencias
+        run: |
+          npm install
+          pip install numpy pandas scipy scikit-learn statsmodels
+
+      - name: 4. Análisis Estático (SonarCloud)
+        uses: SonarSource/sonarcloud-github-action@master
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+
+      - name: 5. Pruebas Unitarias, Integración, Contratos y Cobertura (Jasmine + Istanbul)
+        run: npm run coverage
+
+      - name: 6. Pruebas de Mutación (StrykerJS)
+        run: npm run mutation
+
+      - name: 7. Pruebas Combinatorias ACTS/IPOG y Priorización ML
+        run: |
+          node src/combinatorial/ipogGenerator.js
+          python src/combinatorial/ml_prioritizer.py
+
+      - name: 8. Automatización Codeless (TestCraft Adapter)
+        run: node src/codeless/testcraft_adapter.js
+
+      - name: 9. Modelo Predictivo de Confiabilidad (SMERFS + Frestimate)
+        run: |
+          python analysis/statistical_study.py
+          python src/reliability/hybrid_reliability.py
+
+      - name: 10. Consolidar Reportes y Subir Artefactos del Dashboard
+        run: node run-pipeline.js --consolidate-only
+      - uses: actions/upload-artifact@v4
+        with:
+          name: steamfinder-dashboard-reportes
+          path: |
+            reports/
+            dashboard/

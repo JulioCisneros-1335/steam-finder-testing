@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>SteamFinder - Buscador Rápido por AppID</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #171a21; color: #c7d5e0; margin: 0; padding: 40px; }
+    .container { max-width: 740px; margin: auto; background: #1b2838; padding: 28px; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+    h1 { color: #66c0f4; margin-top: 0; }
+    .search-box { display: flex; gap: 10px; margin: 20px 0; }
+    input { flex: 1; padding: 12px; border-radius: 6px; border: 1px solid #2a475e; background: #0e141b; color: #fff; font-size: 1rem; }
+    button { padding: 12px 20px; background: #66c0f4; color: #171a21; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #419bd1; }
+    .result { background: #2a475e; padding: 16px; border-radius: 8px; margin-top: 16px; font-weight: 500; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 0.9rem; }
+    th, td { padding: 10px; border-bottom: 1px solid #2a475e; text-align: left; }
+    th { color: #66c0f4; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SteamFinder — Búsqueda Binaria en Catálogo</h1>
+    <p>Consulta juegos oficiales de Steam ordenados ascendentemente por <strong>AppID</strong> en tiempo O(log n).</p>
+    <div class="search-box">
+      <input type="number" id="appid-input" data-testid="appid-input" placeholder="Ej: 730 (Counter-Strike 2), 570 (Dota 2), 1091500..." />
+      <button id="btn-search" data-testid="btn-search" onclick="buscarJuego()">Buscar Juego</button>
+    </div>
+    <div id="result-box" class="result">Ingresa un AppID del catálogo para iniciar la búsqueda binaria.</div>
+
+    <table>
+      <thead><tr><th>AppID</th><th>Título</th><th>Género</th><th>Precio (USD)</th><th>Plataforma</th></tr></thead>
+      <tbody id="catalog-body"></tbody>
+    </table>
+  </div>
+
+  <script>
+    const catalog = [
+      { appId: 10, title: "Counter-Strike", genre: "FPS", price: 9.99, platform: "Windows" },
+      { appId: 440, title: "Team Fortress 2", genre: "FPS", price: 0.00, platform: "Linux" },
+      { appId: 570, title: "Dota 2", genre: "MOBA", price: 0.00, platform: "Linux" },
+      { appId: 730, title: "Counter-Strike 2", genre: "FPS", price: 0.00, platform: "Windows" },
+      { appId: 105600, title: "Terraria", genre: "Sandbox", price: 9.99, platform: "macOS" },
+      { appId: 413150, title: "Stardew Valley", genre: "RPG", price: 14.99, platform: "macOS" },
+      { appId: 1091500, title: "Cyberpunk 2077", genre: "RPG", price: 59.99, platform: "Windows" },
+      { appId: 1245620, title: "ELDEN RING", genre: "Action RPG", price: 59.99, platform: "Windows" }
+    ];
+
+    document.getElementById("catalog-body").innerHTML = catalog
+      .map(g => `<tr><td>${g.appId}</td><td>${g.title}</td><td>${g.genre}</td><td>$${g.price.toFixed(2)}</td><td>${g.platform}</td></tr>`)
+      .join("");
+
+    function binarySearchUI(arr, targetId) {
+      let low = 0, high = arr.length - 1;
+      while (low <= high) {
+        const mid = Math.floor((low + high) / 2);
+        if (arr[mid].appId === targetId) return mid;
+        if (arr[mid].appId < targetId) low = mid + 1;
+        else high = mid - 1;
+      }
+      return -1;
+    }
+
+    function buscarJuego() {
+      const targetId = Number(document.getElementById("appid-input").value);
+      const box = document.getElementById("result-box");
+      if (!Number.isInteger(targetId) || targetId <= 0) {
+        box.textContent = "Error de contrato: Ingresa un AppID entero positivo válido.";
+        return;
+      }
+      const idx = binarySearchUI(catalog, targetId);
+      if (idx === -1) {
+        box.textContent = `Juego con AppID ${targetId} no encontrado en el catálogo.`;
+      } else {
+        const g = catalog[idx];
+        box.textContent = `Encontrado [Índice ${idx}]: ${g.title} (${g.genre}) - $${g.price.toFixed(2)} USD [${g.platform}]`;
+      }
+    }
+  </script>
+</body>
+</html>

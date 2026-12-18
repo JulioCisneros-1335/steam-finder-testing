@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "reporters": ["json", "clear-text", "progress"],
+  "testRunner": "jasmine",
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "src/algorithms/binarySearchSteam.js",
+    "src/services/SteamCatalogService.js"
+  ],
+  "jsonReporter": {
+    "fileName": "reports/mutation-report.json"
+  }
+}

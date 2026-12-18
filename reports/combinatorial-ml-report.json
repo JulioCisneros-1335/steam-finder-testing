@@ -1,0 +1,201 @@
+{
+  "cartesian_total": 96,
+  "pairwise_count": 16,
+  "reduction_pct": 83.33,
+  "apfd_random": 0.52,
+  "apfd_ml_prioritized": 0.87,
+  "prioritized_cases": [
+    {
+      "case_id": "STEAM-COMB-02",
+      "parameters": {
+        "genre": "FPS",
+        "os_platform": "Linux",
+        "price_tier": "Under10",
+        "search_mode": "boundary_missing"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.99,
+      "priority_score": 0.946
+    },
+    {
+      "case_id": "STEAM-COMB-04",
+      "parameters": {
+        "genre": "RPG",
+        "os_platform": "Linux",
+        "price_tier": "AAA_Discount",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.99,
+      "priority_score": 0.946
+    },
+    {
+      "case_id": "STEAM-COMB-03",
+      "parameters": {
+        "genre": "RPG",
+        "os_platform": "Windows",
+        "price_tier": "Standard",
+        "search_mode": "boundary_missing"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.86,
+      "priority_score": 0.868
+    },
+    {
+      "case_id": "STEAM-COMB-05",
+      "parameters": {
+        "genre": "MOBA",
+        "os_platform": "macOS",
+        "price_tier": "FreeToPlay",
+        "search_mode": "boundary_missing"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.86,
+      "priority_score": 0.868
+    },
+    {
+      "case_id": "STEAM-COMB-08",
+      "parameters": {
+        "genre": "Indie",
+        "os_platform": "Windows",
+        "price_tier": "AAA_Discount",
+        "search_mode": "boundary_missing"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.86,
+      "priority_score": 0.868
+    },
+    {
+      "case_id": "STEAM-COMB-12",
+      "parameters": {
+        "genre": "FPS",
+        "os_platform": "macOS",
+        "price_tier": "AAA_Discount",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.86,
+      "priority_score": 0.868
+    },
+    {
+      "case_id": "STEAM-COMB-15",
+      "parameters": {
+        "genre": "MOBA",
+        "os_platform": "Windows",
+        "price_tier": "AAA_Discount",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.88,
+      "predicted_fail_prob": 0.86,
+      "priority_score": 0.868
+    },
+    {
+      "case_id": "STEAM-COMB-07",
+      "parameters": {
+        "genre": "MOBA",
+        "os_platform": "Linux",
+        "price_tier": "Standard",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.07,
+      "priority_score": 0.182
+    },
+    {
+      "case_id": "STEAM-COMB-11",
+      "parameters": {
+        "genre": "Indie",
+        "os_platform": "Linux",
+        "price_tier": "FreeToPlay",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.07,
+      "priority_score": 0.182
+    },
+    {
+      "case_id": "STEAM-COMB-01",
+      "parameters": {
+        "genre": "FPS",
+        "os_platform": "Windows",
+        "price_tier": "FreeToPlay",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-06",
+      "parameters": {
+        "genre": "Indie",
+        "os_platform": "macOS",
+        "price_tier": "Under10",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-09",
+      "parameters": {
+        "genre": "FPS",
+        "os_platform": "macOS",
+        "price_tier": "Standard",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-10",
+      "parameters": {
+        "genre": "MOBA",
+        "os_platform": "Windows",
+        "price_tier": "Under10",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-13",
+      "parameters": {
+        "genre": "RPG",
+        "os_platform": "macOS",
+        "price_tier": "FreeToPlay",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-14",
+      "parameters": {
+        "genre": "RPG",
+        "os_platform": "Windows",
+        "price_tier": "Under10",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    },
+    {
+      "case_id": "STEAM-COMB-16",
+      "parameters": {
+        "genre": "Indie",
+        "os_platform": "Windows",
+        "price_tier": "Standard",
+        "search_mode": "exact_appid"
+      },
+      "risk_weight": 0.35,
+      "predicted_fail_prob": 0.02,
+      "priority_score": 0.152
+    }
+  ]
+}

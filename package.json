@@ -1,0 +1,20 @@
+{
+  "name": "steam-finder-testing",
+  "version": "1.0.0",
+  "description": "Buscador de Juegos de Steam con Testing Avanzado, ML Combinatorio y Confiabilidad SMERFS-Frestimate",
+  "main": "src/algorithms/binarySearchSteam.js",
+  "scripts": {
+    "test": "jasmine",
+    "coverage": "nyc --reporter=json-summary --reporter=lcov --reporter=text jasmine",
+    "mutation": "stryker run",
+    "pipeline": "node run-pipeline.js"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "^8.6.0",
+    "@stryker-mutator/jasmine-runner": "^8.6.0",
+    "acorn": "^8.14.0",
+    "fast-check": "^3.22.0",
+    "jasmine": "^5.4.0",
+    "nyc": "^17.1.0"
+  }
+}

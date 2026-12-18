@@ -1,0 +1,103 @@
+{
+  "cartesianTotal": 96,
+  "pairwiseCount": 16,
+  "reductionPct": 83.33,
+  "cases": [
+    {
+      "genre": "FPS",
+      "os_platform": "Windows",
+      "price_tier": "FreeToPlay",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "FPS",
+      "os_platform": "Linux",
+      "price_tier": "Under10",
+      "search_mode": "boundary_missing"
+    },
+    {
+      "genre": "RPG",
+      "os_platform": "Windows",
+      "price_tier": "Standard",
+      "search_mode": "boundary_missing"
+    },
+    {
+      "genre": "RPG",
+      "os_platform": "Linux",
+      "price_tier": "AAA_Discount",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "MOBA",
+      "os_platform": "macOS",
+      "price_tier": "FreeToPlay",
+      "search_mode": "boundary_missing"
+    },
+    {
+      "genre": "Indie",
+      "os_platform": "macOS",
+      "price_tier": "Under10",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "MOBA",
+      "os_platform": "Linux",
+      "price_tier": "Standard",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "Indie",
+      "os_platform": "Windows",
+      "price_tier": "AAA_Discount",
+      "search_mode": "boundary_missing"
+    },
+    {
+      "genre": "FPS",
+      "os_platform": "macOS",
+      "price_tier": "Standard",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "MOBA",
+      "os_platform": "Windows",
+      "price_tier": "Under10",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "Indie",
+      "os_platform": "Linux",
+      "price_tier": "FreeToPlay",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "FPS",
+      "os_platform": "macOS",
+      "price_tier": "AAA_Discount",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "RPG",
+      "os_platform": "macOS",
+      "price_tier": "FreeToPlay",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "RPG",
+      "os_platform": "Windows",
+      "price_tier": "Under10",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "MOBA",
+      "os_platform": "Windows",
+      "price_tier": "AAA_Discount",
+      "search_mode": "exact_appid"
+    },
+    {
+      "genre": "Indie",
+      "os_platform": "Windows",
+      "price_tier": "Standard",
+      "search_mode": "exact_appid"
+    }
+  ]
+}

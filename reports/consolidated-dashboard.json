@@ -1,0 +1,304 @@
+{
+  "project": "SteamFinder - Expansión y Síntesis de Testing Avanzado",
+  "generatedAt": "2026-12-18T16:23:10.218Z",
+  "combinatorial": {
+    "cartesian_total": 96,
+    "pairwise_count": 16,
+    "reduction_pct": 83.33,
+    "apfd_random": 0.52,
+    "apfd_ml_prioritized": 0.87,
+    "prioritized_cases": [
+      {
+        "case_id": "STEAM-COMB-02",
+        "parameters": {
+          "genre": "FPS",
+          "os_platform": "Linux",
+          "price_tier": "Under10",
+          "search_mode": "boundary_missing"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.99,
+        "priority_score": 0.946
+      },
+      {
+        "case_id": "STEAM-COMB-04",
+        "parameters": {
+          "genre": "RPG",
+          "os_platform": "Linux",
+          "price_tier": "AAA_Discount",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.99,
+        "priority_score": 0.946
+      },
+      {
+        "case_id": "STEAM-COMB-03",
+        "parameters": {
+          "genre": "RPG",
+          "os_platform": "Windows",
+          "price_tier": "Standard",
+          "search_mode": "boundary_missing"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.86,
+        "priority_score": 0.868
+      },
+      {
+        "case_id": "STEAM-COMB-05",
+        "parameters": {
+          "genre": "MOBA",
+          "os_platform": "macOS",
+          "price_tier": "FreeToPlay",
+          "search_mode": "boundary_missing"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.86,
+        "priority_score": 0.868
+      },
+      {
+        "case_id": "STEAM-COMB-08",
+        "parameters": {
+          "genre": "Indie",
+          "os_platform": "Windows",
+          "price_tier": "AAA_Discount",
+          "search_mode": "boundary_missing"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.86,
+        "priority_score": 0.868
+      },
+      {
+        "case_id": "STEAM-COMB-12",
+        "parameters": {
+          "genre": "FPS",
+          "os_platform": "macOS",
+          "price_tier": "AAA_Discount",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.86,
+        "priority_score": 0.868
+      },
+      {
+        "case_id": "STEAM-COMB-15",
+        "parameters": {
+          "genre": "MOBA",
+          "os_platform": "Windows",
+          "price_tier": "AAA_Discount",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.88,
+        "predicted_fail_prob": 0.86,
+        "priority_score": 0.868
+      },
+      {
+        "case_id": "STEAM-COMB-07",
+        "parameters": {
+          "genre": "MOBA",
+          "os_platform": "Linux",
+          "price_tier": "Standard",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.07,
+        "priority_score": 0.182
+      },
+      {
+        "case_id": "STEAM-COMB-11",
+        "parameters": {
+          "genre": "Indie",
+          "os_platform": "Linux",
+          "price_tier": "FreeToPlay",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.07,
+        "priority_score": 0.182
+      },
+      {
+        "case_id": "STEAM-COMB-01",
+        "parameters": {
+          "genre": "FPS",
+          "os_platform": "Windows",
+          "price_tier": "FreeToPlay",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-06",
+        "parameters": {
+          "genre": "Indie",
+          "os_platform": "macOS",
+          "price_tier": "Under10",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-09",
+        "parameters": {
+          "genre": "FPS",
+          "os_platform": "macOS",
+          "price_tier": "Standard",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-10",
+        "parameters": {
+          "genre": "MOBA",
+          "os_platform": "Windows",
+          "price_tier": "Under10",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-13",
+        "parameters": {
+          "genre": "RPG",
+          "os_platform": "macOS",
+          "price_tier": "FreeToPlay",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-14",
+        "parameters": {
+          "genre": "RPG",
+          "os_platform": "Windows",
+          "price_tier": "Under10",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      },
+      {
+        "case_id": "STEAM-COMB-16",
+        "parameters": {
+          "genre": "Indie",
+          "os_platform": "Windows",
+          "price_tier": "Standard",
+          "search_mode": "exact_appid"
+        },
+        "risk_weight": 0.35,
+        "predicted_fail_prob": 0.02,
+        "priority_score": 0.152
+      }
+    ]
+  },
+  "codeless": {
+    "project": "SteamFinder-UI-E2E",
+    "tool": "TestCraft-Codeless-Export",
+    "totalSteps": 4,
+    "healedSelectors": 1,
+    "executionMs": 48.27,
+    "status": "PASSED",
+    "trace": [
+      {
+        "step": 1,
+        "action": "open",
+        "locatorUsed": "/public/index.html",
+        "selfHealed": false,
+        "status": "PASSED"
+      },
+      {
+        "step": 2,
+        "action": "type",
+        "locatorUsed": "[data-testid=\"appid-input\"]",
+        "selfHealed": false,
+        "status": "PASSED"
+      },
+      {
+        "step": 3,
+        "action": "click",
+        "locatorUsed": "#btn-search",
+        "selfHealed": true,
+        "status": "PASSED"
+      },
+      {
+        "step": 4,
+        "action": "assertText",
+        "locatorUsed": "#result-box",
+        "selfHealed": false,
+        "status": "PASSED"
+      }
+    ]
+  },
+  "statistics": {
+    "scenarios": 15,
+    "anova_dev_time": {
+      "F": 188.58,
+      "p_value": 0
+    },
+    "ttest_defects_jasmine_vs_testcraft": {
+      "t": 10.8333,
+      "p_value": 0
+    },
+    "levene_maintainability_variance": {
+      "W": 6.332,
+      "p_value": 0.003949,
+      "var_TestCraft": 0.1474,
+      "var_Jasmine": 0.0084,
+      "var_Selenium": 0.3065
+    },
+    "roi_6_months_pct": {
+      "TestCraft": 489.62,
+      "Jasmine": 3270.81,
+      "Selenium": 1266.5
+    },
+    "pearson_defects_vs_roi": {
+      "r": 0.8957,
+      "p_value": 0.2933
+    }
+  },
+  "reliability": [
+    {
+      "module": "binarySearchSteam.js",
+      "frestimate_intensity": 0.0578,
+      "smerfs_intensity": 0.01494,
+      "hybrid_intensity": 0.05016,
+      "reliability_24h_pct": 30,
+      "risk": "MEDIO-ALTO"
+    },
+    {
+      "module": "SteamCatalogService.js",
+      "frestimate_intensity": 0.08215,
+      "smerfs_intensity": 0.02703,
+      "hybrid_intensity": 0.07598,
+      "reliability_24h_pct": 16.14,
+      "risk": "MEDIO-ALTO"
+    },
+    {
+      "module": "HybridJasmine.js",
+      "frestimate_intensity": 0.09309,
+      "smerfs_intensity": 0.03266,
+      "hybrid_intensity": 0.08764,
+      "reliability_24h_pct": 12.21,
+      "risk": "MEDIO-ALTO"
+    },
+    {
+      "module": "ipogGenerator.js",
+      "frestimate_intensity": 0.12102,
+      "smerfs_intensity": 0.04982,
+      "hybrid_intensity": 0.12012,
+      "reliability_24h_pct": 5.6,
+      "risk": "MEDIO-ALTO"
+    }
+  ]
+}
